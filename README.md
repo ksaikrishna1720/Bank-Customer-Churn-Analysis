@@ -125,3 +125,7 @@ This project demonstrates the use of Power BI, Power Query, and DAX to analyze b
 ---
 
 **Developed using:** Microsoft Power BI | Power Query | DAX | Excel
+
+
+
+**Note:** The Power BI dashboard file (`.pbix`) can be downloaded from this repository and opened using Microsoft Power BI Desktop. Dashboard screenshots and PDF documentation are provided for users who want to review the project without downloading the file.
